@@ -13,6 +13,8 @@ Screenshots: ![](https://github.com/sm3mb/IOT-ICP-1/blob/master/ICP-1/Documentat
 ![](https://github.com/sm3mb/IOT-ICP-1/blob/master/ICP-1/Documentation/Screenshot4.jpeg)
 ![](https://github.com/sm3mb/IOT-ICP-1/blob/master/ICP-1/Documentation/Screenshot3.jpeg)
 
+Circuit Diagram : ![](https://github.com/sm3mb/IOT-ICP-1/blob/master/ICP-1/Documentation/Screenshot6.jpeg)
+
 Working: 
 Below are the steps involved for circuit connection
 1.	Take the breadboard, 3 different LED’s, 3 resistors.
@@ -27,6 +29,6 @@ Output:
 Red LED starts blinking first. After few seconds RED LED turns off and yellow LED blinks. Then after yellow LED turns off and green LED will start blinking. This process continues.
 
 Teammates Github links:
-Shravyala : 
-Rajasekhar :
-Karishma :
+[Shravyala Github Link](https://github.com/Shravyala/IOT-Robotic-Programming),
+[Rajashekar Github Link](https://github.com/vemula1802/IOT-Robotic-Programming),
+[Karishma Github Link](https://github.com/karishma78/Iot-robotic-programming)

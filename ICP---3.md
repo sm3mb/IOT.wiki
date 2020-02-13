@@ -35,7 +35,7 @@ The above is the connections for Barometer sensor
 
 ![](https://github.com/sm3mb/IOT/blob/master/ICP-3/Documentation/Complete%20circuit.jpeg)
 
-![](https://github.com/sm3mb/IOT/blob/master/ICP-3/Documentation/Pressure%20value%20with%20buzzer%20sensor.jpeg)
+![](https://github.com/sm3mb/IOT/blob/master/ICP-3/Documentation/With%20Buzzer.jpeg)
 The above is the connections for Complete weather station
 
 ![](https://github.com/sm3mb/IOT/blob/master/ICP-3/Documentation/Thingspeak%201.jpeg)

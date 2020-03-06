@@ -11,13 +11,13 @@
 
 ### Required Components
 
-Arduino
-Node red
-Node.js
-VS Code/ any IDE
-Breadboard
-Leds
-Connecting wires
+* Arduino
+* Node red
+* Node.js
+* VS Code/ any IDE
+* Breadboard
+* Leds
+* Connecting wires
 
 ### Flow
 

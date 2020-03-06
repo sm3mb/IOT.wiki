@@ -9,6 +9,16 @@
 
 [Youtube Video Link](https://youtu.be/C60bit7GVEU)
 
+### Required Components
+
+Arduino
+Node red
+Node.js
+VS Code/ any IDE
+Breadboard
+Leds
+Connecting wires
+
 ### Flow
 
 * Deploy the StandardFirmata into Arduino board to work with the Node red nodes.

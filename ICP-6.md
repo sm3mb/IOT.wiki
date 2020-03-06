@@ -11,6 +11,8 @@
 
 ### Flow
 
+* Deploy the StandardFirmata into Arduino board to work with the Node red nodes.
+
 * Created a custom node that converts the Uppercase letters to lower case.
 
 ![](https://github.com/sm3mb/IOT/blob/master/ICP-6/Documentation/screenshots/lowercase.png)
@@ -30,6 +32,16 @@
 * Traffic Lights flow created using nodes
 
 ![](https://github.com/sm3mb/IOT/blob/master/ICP-6/Documentation/screenshots/traffic%20lights%20flow.png)
+
+* Circuit Daigram 
+
+![](https://github.com/sm3mb/IOT/blob/master/ICP-6/Documentation/screenshots/Circuit.jpg)
+
+* Traffic Light Output
+
+![](https://github.com/sm3mb/IOT/blob/master/ICP-6/Documentation/screenshots/green.jpg)
+
+![](https://github.com/sm3mb/IOT/blob/master/ICP-6/Documentation/screenshots/red.jpg)
 
 ### Teammates Github Links
 [Rajashekar Reddy Vemula](https://github.com/vemula1802/IOT-Robotic-Programming)

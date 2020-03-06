@@ -1,4 +1,4 @@
-**# Traffic Lights using Node Red**
+** Traffic Lights using Node Red**
 
 ### Pre-requisites 
 

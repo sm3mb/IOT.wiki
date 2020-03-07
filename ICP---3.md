@@ -46,6 +46,7 @@ The above is the results in Thingspeak account
 The above is the results displaying in Thingspeak App
 
 ### Teammates Github Links
-[Rajashekar Reddy Vemula](https://github.com/vemula1802/IOT-Robotic-Programming)
-[Karishma Yallanki ](https://github.com/karishma78/Iot-robotic-programming)
-[Keesari Shravyala](https://github.com/Shravyala/IOT-Robotic-Programming)
+[Rajashekar Reddy Vemula](https://github.com/vemula1802/IOT-Robotic-Programming/tree/master/ICP3)
+[Karishma Yallanki ](https://github.com/karishma78/Iot-robotic-programming/tree/master/icp%203)
+[Keesari Shravyala](https://github.com/Shravyala/IOT-Robotic-Programming/tree/master/ICP-3)
+[Sarath Manikonda](https://github.com/sm3mb/IOT/tree/master/ICP-3)

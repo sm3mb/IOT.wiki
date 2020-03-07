@@ -24,6 +24,7 @@
 ![](https://github.com/sm3mb/IOT/blob/master/ICP-2/Documentation/Code%20Uploading.jpeg)
 
 ### Teammates Github Links
-[Rajashekar Reddy Vemula](https://github.com/vemula1802/IOT-Robotic-Programming)
-[Karishma Yallanki ](https://github.com/karishma78/Iot-robotic-programming)
-[Keesari Shravyala](https://github.com/Shravyala/IOT-Robotic-Programming)
+[Rajashekar Reddy Vemula](https://github.com/vemula1802/IOT-Robotic-Programming/tree/master/ICP2)
+[Karishma Yallanki ](https://github.com/karishma78/Iot-robotic-programming/tree/master/icp%202)
+[Keesari Shravyala](https://github.com/Shravyala/IOT-Robotic-Programming/tree/master/ICP-2)
+[Sarath Manikonda](https://github.com/sm3mb/IOT/tree/master/ICP-2)

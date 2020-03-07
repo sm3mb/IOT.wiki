@@ -42,7 +42,7 @@ The above are the code blocks developed in MIT App Inventor
 The above is the circuit connections
 
 ### Teammates Github Links
-[Rajashekar Reddy Vemula](https://github.com/vemula1802/IOT-Robotic-Programming/tree/master/ICP4)
-[Karishma Yallanki ](https://github.com/karishma78/Iot-robotic-programming/tree/master/icp%204)
+[Rajashekar Reddy Vemula](https://github.com/vemula1802/IOT-Robotic-Programming/tree/master/ICP%204)
+[Karishma Yallanki ](https://github.com/karishma78/Iot-robotic-programming/tree/master/ICP%204)
 [Keesari Shravyala](https://github.com/Shravyala/IOT-Robotic-Programming/tree/master/ICP-4)
 [Sarath Manikonda](https://github.com/sm3mb/IOT/tree/master/ICP-4)

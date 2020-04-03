@@ -12,6 +12,8 @@ PACKAGES NEEDED:
  
 IDE : Pycharm
 
+Youtube Link : https://youtu.be/07Ndmi9WHhk
+
 IMPLEMENTATION:
 
 * First step is to install the python. Make sure you install the python version of 3.5 to 3.7 as TensorFlow 2.0 is supporting with those versions.

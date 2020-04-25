@@ -7,7 +7,7 @@ In the last ICP we have learned how to build a eleego robot and we learned how t
 * Ultrasonic sensor
 * line sensor
 
-Youtube Link:https://www.youtube.com/watch?v=O0XnfbgHLqk
+Youtube Link: [https://youtu.be/GzQ0Nspcu4g](https://youtu.be/GzQ0Nspcu4g)
 
 ## **IMPLEMENTATION:**
 

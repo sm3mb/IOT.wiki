@@ -43,17 +43,17 @@ OUTPUT IMAGES:
 
 ![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-1/Documentation/output/Capture.JPG)
 
-![](https://github.com/sm3mb/IOT/blob/master/ICP-1/Documentation/output/Caroutput.JPG)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-1/Documentation/output/Caroutput.JPG)
 
-![](https://github.com/sm3mb/IOT/blob/master/ICP-1/Documentation/output/Catoutput.JPG)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-1/Documentation/output/Catoutput.JPG)
 
-![](https://github.com/sm3mb/IOT/blob/master/ICP-1/Documentation/output/output2.JPG)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-1/Documentation/output/output2.JPG)
 
-![](https://github.com/sm3mb/IOT/blob/master/ICP-1/Documentation/output/chairoutput.JPG)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-1/Documentation/output/chairoutput.JPG)
 
-![](https://github.com/sm3mb/IOT/blob/master/ICP-1/Documentation/output/input4.JPG)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-1/Documentation/output/input4.JPG)
 
-![](https://github.com/sm3mb/IOT/blob/master/ICP-1/Documentation/output/trafficoutput.JPG)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-1/Documentation/output/trafficoutput.JPG)
 
 
 CONCLUSION:

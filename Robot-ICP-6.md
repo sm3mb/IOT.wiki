@@ -28,8 +28,8 @@ Youtube link : https://www.youtube.com/watch?v=DBkxvTXFn6E&feature=youtu.be
 ![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-6/Documentation/img3.jpeg)
 ![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-6/Documentation/img4.jpeg)
 ![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-6/Documentation/output.jpeg)
-![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-6/Documentation/output1.jpeg)
-![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-6/Documentation/output2.jpeg)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-6/Documentation/output1.jpg)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-6/Documentation/output2.jpg)
 
 ## CONCLUSION:
 From this ICP we learned interfacing the Raspberry pi with Arduino.

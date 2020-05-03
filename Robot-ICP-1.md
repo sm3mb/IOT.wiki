@@ -41,7 +41,7 @@ IMPLEMENTATION:
 
 OUTPUT IMAGES:
 
-![](https://github.com/sm3mb/IOT/blob/master/ICP-9/Documentation/output/Capture.JPG)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-9/Documentation/output/Capture.JPG)
 
 ![](https://github.com/sm3mb/IOT/blob/master/ICP-9/Documentation/output/Caroutput.JPG)
 

@@ -14,15 +14,15 @@ Youtube Link: [https://youtu.be/GzQ0Nspcu4g](https://youtu.be/GzQ0Nspcu4g)
 * first we need the completely build eleego robot and check it with the basic sample codes like moving back and forth and moving in circles,if it works now its time to advance to the next stage.
 * now, you need a ultrasonic sensor and line sensor, first we will check if it is working with the ultrasonic sensor,in the eleego robot,we have already connected the ultrasonic sensor and now we will check how it is working.
 
-![](https://github.com/sm3mb/IOT/blob/master/ICP-12/Documentation/img1.png)
-![](https://github.com/sm3mb/IOT/blob/master/ICP-12/Documentation/img2.png)
-![](https://github.com/sm3mb/IOT/blob/master/ICP-12/Documentation/img3.png)
-![](https://github.com/sm3mb/IOT/blob/master/ICP-12/Documentation/img4.png)
-![](https://github.com/sm3mb/IOT/blob/master/ICP-12/Documentation/img5.png)
-![](https://github.com/sm3mb/IOT/blob/master/ICP-12/Documentation/img6.png)
-![](https://github.com/sm3mb/IOT/blob/master/ICP-12/Documentation/img7.jpeg)
-![](https://github.com/sm3mb/IOT/blob/master/ICP-12/Documentation/img8.jpeg)
-![](https://github.com/sm3mb/IOT/blob/master/ICP-12/Documentation/img9.jpeg)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-4/Documentation/img1.png)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-4/Documentation/img2.png)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-4/Documentation/img3.png)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-4/Documentation/img4.png)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-4/Documentation/img5.png)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-4/Documentation/img6.png)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-4/Documentation/img7.jpeg)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-4/Documentation/img8.jpeg)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-4/Documentation/img9.jpeg)
 
 * In the above images you can see how the ultasonic sensor moves in different directions to avoid and detect the obstacles and also how the robot is tracing the line to move forward in the line direction.
 * we should write the code for the ultrasonic sensor along with the eleego robot working and we will be writing code like when it spots a obstacle near it or within particular range,it has to take the sides in which there will be no other obstacles,this is how it avoids obstacles and continue to travel in the directions we have given it.

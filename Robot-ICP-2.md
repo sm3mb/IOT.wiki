@@ -44,19 +44,19 @@ OUTPUT IMAGES:
 
 * The below is the output for the drilling audio file. It is giving 96% for drilling class.
 
-![](https://github.com/sm3mb/IOT/blob/master/ICP-10/Documentation/Screenshots/drilloutput.PNG)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-2/Documentation/Screenshots/drilloutput.PNG)
 
 * The below is the wave plot for the drilling audio file.
 
-![](https://github.com/sm3mb/IOT/blob/master/ICP-10/Documentation/Screenshots/drillplot.PNG)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-2/Documentation/Screenshots/drillplot.PNG)
 
 * The below is the output for the Siren audio file. It is giving 99% for Siren class.
 
-![](https://github.com/sm3mb/IOT/blob/master/ICP-10/Documentation/Screenshots/sirenoutput.PNG)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-2/Documentation/Screenshots/sirenoutput.PNG)
 
 * The below is the wave plot for the Siren audio file.
 
-![](https://github.com/sm3mb/IOT/blob/master/ICP-10/Documentation/Screenshots/sirenplot.PNG)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-2/Documentation/Screenshots/sirenplot.PNG)
 
 CONCLUSION:
 

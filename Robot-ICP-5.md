@@ -34,15 +34,15 @@ Youtube link : https://www.youtube.com/watch?v=DBkxvTXFn6E&feature=youtu.be
 * We can finally control the Robot from the MIT App.
 
 
-![](https://github.com/sm3mb/IOT/blob/master/ICP-13/Documentation/MIT.jpeg)
-![](https://github.com/sm3mb/IOT/blob/master/ICP-13/Documentation/MIT1.jpeg)
-![](https://github.com/sm3mb/IOT/blob/master/ICP-13/Documentation/MIT2.jpeg)
-![](https://github.com/sm3mb/IOT/blob/master/ICP-13/Documentation/MIT3.jpeg)
-![](https://github.com/sm3mb/IOT/blob/master/ICP-13/Documentation/img1.jpeg)
-![](https://github.com/sm3mb/IOT/blob/master/ICP-13/Documentation/img2.jpeg)
-![](https://github.com/sm3mb/IOT/blob/master/ICP-13/Documentation/img3.jpeg)
-![](https://github.com/sm3mb/IOT/blob/master/ICP-13/Documentation/img4.jpeg)
-![](https://github.com/sm3mb/IOT/blob/master/ICP-13/Documentation/output.jpeg)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-5/Documentation/MIT.jpeg)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-5/Documentation/MIT1.jpeg)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-5/Documentation/MIT2.jpeg)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-5/Documentation/MIT3.jpeg)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-5/Documentation/img1.jpeg)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-5/Documentation/img2.jpeg)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-5/Documentation/img3.jpeg)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-5/Documentation/img4.jpeg)
+![](https://github.com/sm3mb/IOT/blob/master/Robot-ICP-5/Documentation/output.jpeg)
 
 ## CONCLUSION:
 From this ICP we learned connecting and controlling the Elegoo Robot with the MIT App and connecting Arduino with Raspberry Pi.
@@ -52,4 +52,4 @@ Team members: Github Links
 * Karishma yallanki https://github.com/karishma78/Iot-robotic-programming
 * Rajashekar Vemula https://github.com/vemula1802/IOT-Robotic-Programming
 * Keesari Shravyala https://github.com/Shravyala/IOT-Robotic-Programming
-* sarath krishna https://github.com/sm3mb/IOT/tree/master/ICP-13
+* sarath krishna https://github.com/sm3mb/IOT

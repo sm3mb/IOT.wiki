@@ -10,7 +10,7 @@ In this ICP object detection is done using Raspberry Pi and Pi Camera.
 
 •	Pi Camera
 
- Youtube Link: https://www.youtube.com/watch?v=ZQiyNL2y-N4&feature=youtu.be
+ Youtube Link: https://youtu.be/ZQiyNL2y-N4
 
 # Implementation:
 
